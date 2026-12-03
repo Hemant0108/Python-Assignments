@@ -1,2 +1,2 @@
-# Python-Assignments
+# Assignments
 Python and data science assignments and projects.
